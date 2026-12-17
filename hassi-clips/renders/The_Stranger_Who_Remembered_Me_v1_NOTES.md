@@ -187,3 +187,12 @@ All synthesised by `tools/mix_stranger.py` (no library samples), timed from the 
 > Did you notice the ring? 💍 Watch his left hand at 0:12… then look at the photograph again. 👀
 
 **Cover concept:** the old man, close, tender, his ringed hand at the bottom of the frame, the pendant glowing. Title in the middle band: **"YOU'RE LATE TODAY."** in Inter Black with a heavy black edge, and a gold italic serif line beneath: *He had never seen this man before.* "HASSI CLIPS" small at the top.
+
+## Delivery check (final render)
+
+- File: `The_Stranger_Who_Remembered_Me_Gatsby_v1.mp4`. h264 1080x1920, 30 fps, 1609 frames, 53.63 s, AAC 48 kHz 256k, 53 MB.
+- Loudness (ffmpeg ebur128): **-14.7 LUFS integrated**, LRA 2.4 LU, true peak **-1.5 dBFS**.
+- Rendered in 9 resumable chunks of 200 frames, joined by stream copy. Frames either side of each join (6.6 s, 13.3 s, 46.6 s) were checked and are continuous.
+- 20 frames sampled across the film and compared with the words spoken: each one shows its line (ring on "crooked brass ring", clock on "six forty", photo on "four. A black coffee", handwriting on "When you're old enough", the black closing card on "Some stories wait years to be told.").
+- Known nit: in S18 the one-word caption ("ink") sits just over the end of the handwritten "understand." on the photo's back.
+- Not verified here: how the voice sounds to a listener, and playback in motion (frames only).
