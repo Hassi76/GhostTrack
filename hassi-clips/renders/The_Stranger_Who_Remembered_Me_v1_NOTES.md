@@ -196,3 +196,17 @@ All synthesised by `tools/mix_stranger.py` (no library samples), timed from the 
 - 20 frames sampled across the film and compared with the words spoken: each one shows its line (ring on "crooked brass ring", clock on "six forty", photo on "four. A black coffee", handwriting on "When you're old enough", the black closing card on "Some stories wait years to be told.").
 - Known nit: in S18 the one-word caption ("ink") sits just over the end of the handwritten "understand." on the photo's back.
 - Not verified here: how the voice sounds to a listener, and playback in motion (frames only).
+
+## v2 fixes and delivery check
+
+File: `The_Stranger_Who_Remembered_Me_Gatsby_v2.mp4` (cover: `The_Stranger_Who_Remembered_Me_cover_v2.jpg`)
+
+**Fixes**
+- Hands going into the table: both seats moved further from the table (±0.7 m), and the arms were re-posed so hands rest in the lap or on top of the tabletop, never through it. A per-frame hand-against-table check across all 1609 frames reports CLEAN.
+- The old man's moustache: it now sits on the upper lip, between the eye bags and the mouth, drawn over the mouth with one outline.
+
+**Delivery check**
+- 1080×1920, 30 fps, 1609 frames, 53.63 s, h264 + AAC.
+- −14.7 LUFS integrated, LRA 2.4 LU, true peak −1.5 dBFS.
+- Frames sampled at 135, 520, 735, 790, 1140, 1250, 1470 and 1600: hands are clear of the table, and the moustache is in place.
+- Unchanged from v1: in S18 the caption "ink" still overlaps "understand.".
